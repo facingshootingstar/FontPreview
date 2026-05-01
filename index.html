@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>FontPreview — Google Font Previewer</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="app">
+    <h1 class="title">🔤 Font<span class="accent">Preview</span></h1>
+    <div class="controls">
+        <input type="text" id="search" class="input" placeholder="Search fonts..." oninput="filter()">
+        <input type="text" id="custom-text" class="input input-lg" placeholder="Preview text..." value="The quick brown fox jumps over the lazy dog" oninput="updatePreview()">
+        <div class="sliders">
+            <div class="ctrl"><label>Size: <span id="size-val">32</span>px</label><input type="range" class="slider" id="size" min="12" max="80" value="32" oninput="updatePreview()"></div>
+            <div class="ctrl"><label>Weight: <span id="weight-val">400</span></label><input type="range" class="slider" id="weight" min="100" max="900" value="400" step="100" oninput="updatePreview()"></div>
+        </div>
+    </div>
+    <div class="font-list" id="font-list"></div>
+</div>
+<script src="app.js"></script>
+</body></html>
